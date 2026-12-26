@@ -23,7 +23,7 @@
   "version": "10.4.3-1-x",
   "main": "index.js",
   "dependencies": {
-    "@babel/runtime": "^7.26.10",
+    "@babel/runtime": "^7.27.0",
     "@polkadot/util": "0.2.1",
     "@polkadot/util-crypto": "0.13.1"
   },

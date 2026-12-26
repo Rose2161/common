@@ -22,7 +22,7 @@
   "type": "module",
   "version": "10.4.3-1-x",
   "dependencies": {
-    "@babel/runtime": "^7.26.10",
+    "@babel/runtime": "^7.27.0",
     "@polkadot/x-global": "11.0.1"
   }
 }
