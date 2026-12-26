@@ -22,7 +22,7 @@
   "main": "node.js",
   "react-native": "react-native.js",
   "dependencies": {
-    "@babel/runtime": "^7.26.10",
+    "@babel/runtime": "^7.27.0",
     "@polkadot/x-global": "11.0.1"
   },
   "devDependencies": {

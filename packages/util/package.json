@@ -37,7 +37,7 @@
     }
   },
   "dependencies": {
-    "@babel/runtime": "^7.26.10",
+    "@babel/runtime": "^7.27.0",
     "@polkadot/x-bigint": "10.4.3-1-x",
     "@polkadot/x-global": "10.4.3-1-x",
     "@polkadot/x-textdecoder": "10.4.3-1-x",
